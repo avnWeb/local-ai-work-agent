@@ -14,7 +14,7 @@ def load_system_prompt():
 
 def clean_response(text):
     """
-    Clean common Qwen thinking/reasoning output.
+    Clean ollama thinking models thinking/reasoning output.
     """
 
     if EXPECTED_TEST_RESPONSE in text:
